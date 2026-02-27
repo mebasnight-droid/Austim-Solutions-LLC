@@ -1,0 +1,16 @@
+cd /path/to/project
+git init
+echo "tutor site package" > README.md
+# optional: create .gitignore (example)
+cat > .gitignore <<'EOF'
+node_modules/
+.env
+.DS_Store
+dist/
+build/
+EOF
+git add .
+git commit -m "Initial import of tutor site package"
+git branch -M main
+git remote add origin https://github.com/YOUR_GITHUB_USERNAME/tutor-site-package.git
+git push -u origin main
